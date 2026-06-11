@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<a href="content://media/external/downloads/44664">
+    <button>Klik dong🌹</button>
+</a>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:#ff69b4;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+}
+
+/* Tombol */
+button{
+    position:relative;
+    z-index:10;
+    padding:20px 45px;
+    font-size:28px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff1493;
+    cursor:pointer;
+
+    box-shadow:
+        0 0 15px yellow,
+        0 0 30px gold,
+        0 0 50px yellow;
+
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:
+        0 0 10px yellow,
+        0 0 20px gold;
+    }
+    to{
+        box-shadow:
+        0 0 25px yellow,
+        0 0 50px gold,
+        0 0 80px yellow;
+    }
+}
+
+/* Hati */
+.heart{
+    position:absolute;
+    color:#ff0033;
+    opacity:0.8;
+    text-shadow:
+        0 0 10px yellow,
+        0 0 20px gold,
+        0 0 30px yellow;
+}
+</style>
+</head>
+<body>
+
+
+<!-- Banyak hati -->
+<span class="heart" style="top:5%;left:5%;font-size:35px;">❤️</span>
+<span class="heart" style="top:10%;left:20%;font-size:40px;">❤️</span>
+<span class="heart" style="top:7%;left:40%;font-size:30px;">❤️</span>
+<span class="heart" style="top:15%;left:60%;font-size:45px;">❤️</span>
+<span class="heart" style="top:8%;left:80%;font-size:35px;">❤️</span>
+
+<span class="heart" style="top:30%;left:10%;font-size:40px;">❤️</span>
+<span class="heart" style="top:35%;left:85%;font-size:40px;">❤️</span>
+
+<span class="heart" style="top:60%;left:8%;font-size:45px;">❤️</span>
+<span class="heart" style="top:70%;left:20%;font-size:35px;">❤️</span>
+<span class="heart" style="top:65%;left:75%;font-size:40px;">❤️</span>
+<span class="heart" style="top:80%;left:90%;font-size:35px;">❤️</span>
+
+<span class="heart" style="top:90%;left:10%;font-size:30px;">❤️</span>
+<span class="heart" style="top:85%;left:45%;font-size:45px;">❤️</span>
+<span class="heart" style="top:90%;left:70%;font-size:35px;">❤️</span>
+
+</body>
+</html>
